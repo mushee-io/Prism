@@ -289,7 +289,7 @@ export default function HomePage() {
             <div className="section-kicker">Contact</div>
             <h2>Build trusted RWA infrastructure with Mushee Prism.</h2>
             <p>
-              Explore the Mushee ecosystem, follow updates, and use this page as the basis for your grant and demo narrative.
+              Explore the Mushee ecosystem, follow update.
             </p>
           </div>
           <div className="cta-row footer-buttons">
